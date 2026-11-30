@@ -1,0 +1,11 @@
+order_id,drink_name,size,quantity,line_total
+1,Latte,Medium,2,7.50
+1,Espresso,Small,1,1.50
+2,Americano,Large,1,3.00
+3,Cappuccino,Small,1,3.00
+3,Tea,Medium,4,7.50
+4,Latte,Small,1,3.00
+5,Tea,Large,2,4.50
+6,Cappuccino,Medium,2,7.50
+6,Espresso,Large,1,2.25
+7,Americano,Small,1,2.00
